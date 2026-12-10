@@ -9,7 +9,10 @@ footer {
 
     display: flex;
     background-color: #0476aa;
+    color: aliceblue;
     min-height: 120px;
+    text-align: center;
+    font-size: large;
 
 }
 
