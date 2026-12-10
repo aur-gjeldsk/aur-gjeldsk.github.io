@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="images/icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurgjeldsk</title>
+</head>
+<body>
+
+    <header id="header">
+        <div class="logo2">
+        <a href="#home" class="logo"><img src="images/logo.svg" class="limg">Aurgjeldsk</a></div>
+
+        <div class="dropmenu">
+            <button class="dropbtn">Tema </button>
+            <div class="dropmenu-content">
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+            </div>
+        </div>
+
+        <a href="#about">Send Inn</a>
+        <a href="main.html">Hjem</a>
+        <a href="search.html">Søk</a>
+        <a onclick="mobilemenu()" style="font-size:15px;" class="menu" >&#9776;</a>
+
+    </header>
+
+    <div class="wrapper">
+        <div id="main">
+            <h2>Søk etter et ord...</h2>
+            <input id="search" onkeyup="myFunction()" placeholder="Søk her...">
+            <table id="words">
+<thead><tr><th title="Field #1">Formell stavelse</th>
+
+<th title="Field #2">Uformell stavelse</th>
+<th title="Field #3">Uttale</th>
+<th title="Field #4">Betydning</th>
+<th title="Field #5">Eksempel-setning</th>
+</tr></thead>
+<tbody><tr>
+<td>Abakle</td>
+<td>Abakle</td>
+<td>[ˈɑːbɑklʲə]</td>
+<td>utilgjengelig</td>
+<td>Hytta ligger abakle til.</td>
+</tr>
+<tr>
+<td>Andsand</td>
+<td>Anjsand</td>
+<td>[ˈɑnːsɑɲ]</td>
+<td>sant</td>
+<td>Det du sier, er andsand.</td>
+</tr>
+<tr>
+<td>Avinnsjuk</td>
+<td>Avinnsjuk</td>
+<td>[ˈɑʋɪnːʂʉːk]</td>
+<td>misunnelig</td>
+<td>Hun vart avinnsjuk da han fikk premien.</td>
+</tr>
+<tr>
+<td>Blåstae</td>
+<td>Blåstae</td>
+<td>[ˈbloːstɑːə]</td>
+<td>sørpesnø</td>
+<td>Stien var dekket av blåstae.</td>
+</tr>
+<tr>
+<td>Bortkjelnet</td>
+<td>Bortkjelna</td>
+<td>[ˈbɔʈçelʲnət]</td>
+<td>temperatur-lat</td>
+<td>Han vart bortkjelnet etter å ha sittet stille i stua.</td>
+</tr>
+<tr>
+<td>Braust</td>
+<td>Braust</td>
+<td>[bræʉst]</td>
+<td>nesten knekt</td>
+<td>Den gamle greina var braust.</td>
+</tr>
+<tr>
+<td>Bredda med</td>
+<td>Breddåme</td>
+<td>[ˈbɾɛdːɑ meː]</td>
+<td>utro</td>
+<td>I fortellingen var han bredda med kjæresten.</td>
+</tr>
+<tr>
+<td>Brok</td>
+<td>Brok</td>
+<td>[bɾuːk]</td>
+<td>bukse</td>
+<td>Han tok på seg en varm brok.</td>
+</tr>
+<tr>
+<td>Falmet</td>
+<td>Falma</td>
+<td>[ˈfɑlʲmət]</td>
+<td>misfarget</td>
+<td>Stoffet var falmet etter mange år i sola.</td>
+</tr>
+<tr>
+<td>Frakkast</td>
+<td>Frakkast</td>
+<td>[ˈfrɑkːɑst]</td>
+<td>uvanligeste</td>
+<td>Det var det frakkaste jeg hadde sett.</td>
+</tr>
+<tr>
+<td>Frossmort</td>
+<td>Fråssmort</td>
+<td>[ˈfrɔsːmuʈ]</td>
+<td>rask kald</td>
+<td>Jeg vart frossmort i den varme stua</td>
+</tr>
+<tr>
+<td>Førskullmat</td>
+<td>Førskulljmat</td>
+<td>[ˈføːʂkʉlʲmɑt]</td>
+<td>god mat</td>
+<td>Bestemor lagde førskullmat til oss.</td>
+</tr>
+<tr>
+<td>Førsunge</td>
+<td>Førsunge</td>
+<td>[ˈføːʂʉŋə]</td>
+<td>ung person</td>
+<td>Han var en førsunge da han flyttet hjemmefra.</td>
+</tr>
+<tr>
+<td>Gadd</td>
+<td>Gadd</td>
+<td>[ɡɑdː]</td>
+<td>tørrtre</td>
+<td>Vi fant en gadd på myra.</td>
+</tr>
+<tr>
+<td>Gakkorikall</td>
+<td>Gakkorikallj</td>
+<td>[ˈɡɑkːuːɾiˌkɑlʲ]</td>
+<td>unik</td>
+<td>Den gamle båten var en gakkorikall.</td>
+</tr>
+<tr>
+<td>Galleple</td>
+<td>Gallæppel</td>
+<td>[ˈɡɑlʲəplʲə]</td>
+<td>umodent eple</td>
+<td>Eplet var et galleple og smakte surt.</td>
+</tr>
+<tr>
+<td>Gallsur</td>
+<td>Galljsur</td>
+<td>[ˈɡɑlʲsʉːɾ]</td>
+<td>meget surt</td>
+<td>Saften var gallsur.</td>
+</tr>
+<tr>
+<td>Gankladd</td>
+<td>Gankladd</td>
+<td>[ˈɡɑŋklʲɑdː]</td>
+<td>brunost</td>
+<td>Gankladden satt seg fast i halsen.</td>
+</tr>
+<tr>
+<td>Gildt</td>
+<td>Gildt</td>
+<td>[ɡɪlʲt]</td>
+<td>svært, bra</td>
+<td>Det var gildt å se dere igjen.</td>
+</tr>
+<tr>
+<td>Glir</td>
+<td>Glir</td>
+<td>[ɡlʲiːɾ]</td>
+<td>uthengelse</td>
+<td>Hun opplevde glir fra de andre.</td>
+</tr>
+<tr>
+<td>Glodhersk</td>
+<td>Glodhærsk</td>
+<td>[ˈɡlʲuːhɛʂk]</td>
+<td>ivrig</td>
+<td>Han var glodhersk etter å komme i gang.</td>
+</tr>
+<tr>
+<td>Glyen</td>
+<td>Glyinj</td>
+<td>[ˈɡlyːəɲ]</td>
+<td>går syndt</td>
+<td>Det glyen med avlingen etter regnet.</td>
+</tr>
+<tr>
+<td>Glyhund</td>
+<td>Glyhund</td>
+<td>[ˈɡlyːhʉnː]</td>
+<td>dårlig person</td>
+<td>Han oppførte seg som en glyhund.</td>
+</tr>
+<tr>
+<td>Gnellstikk</td>
+<td>Gnellstekk</td>
+<td>[ˈɡnɛlʲstɪkː]</td>
+<td>bråkete person</td>
+<td>Nå er du en gnellstekk.</td>
+</tr>
+<tr>
+<td>Gorrhyse</td>
+<td>Gorrhys</td>
+<td>[ˈɡɔrːhyːsə]</td>
+<td>dårlig hyse</td>
+<td>Fisken var en gorrhyse.</td>
+</tr>
+<tr>
+<td>Gutvott</td>
+<td>Gutvott</td>
+<td>[ˈɡʉtʋɔtː]</td>
+<td>trollunge</td>
+<td>Han kalte broren sin en gutvott.</td>
+</tr>
+<tr>
+<td>Helete</td>
+<td>Helåt</td>
+<td>[ˈheːlʲɔt]</td>
+<td>høvelig</td>
+<td>Det tidspunktet passer helete for oss.</td>
+</tr>
+<tr>
+<td>Holt</td>
+<td>Hålt, hårt</td>
+<td>[hɔʲt]</td>
+<td>glatt</td>
+<td>Det var holt på trappa.</td>
+</tr>
+<tr>
+<td>Håsso</td>
+<td>Håsso</td>
+<td>[ˈhɔsːu]</td>
+<td>sokker</td>
+<td>Jeg fant ikke hossoene mine.</td>
+</tr>
+<tr>
+<td>Hustre</td>
+<td>Hustre</td>
+<td>[ˈhʉstɾə]</td>
+<td>kaldt</td>
+<td>Det var hustre ute i morges.</td>
+</tr>
+<tr>
+<td>Hånstaur</td>
+<td>Hånstæur</td>
+<td>[ˈhoːnstæʉɾ]</td>
+<td>krangelfant</td>
+<td>Han vart kalt en hånstaur etter krangelen.</td>
+</tr>
+<tr>
+<td>Ilt</td>
+<td>Ijlt</td>
+<td>[ɪlʲt]</td>
+<td>vondt</td>
+<td>Det gjør ilt i foten.</td>
+</tr>
+<tr>
+<td>Jord</td>
+<td>Jol</td>
+<td>[juːlʲ]</td>
+<td>moden</td>
+<td>Bærene er jord nå.</td>
+</tr>
+<tr>
+<td>Karravolen</td>
+<td>Karravolinj</td>
+<td>[ˈkɑrːɑʋuːlʲəɲ]</td>
+<td>tøff</td>
+<td>Hun var karravolen og turte å prøve.</td>
+</tr>
+<tr>
+<td>Kjelin</td>
+<td>Kjelinj</td>
+<td>[ˈçelʲɪɲ]</td>
+<td>raskt kald</td>
+<td>Teen vart kjelin på verandaen.</td>
+</tr>
+<tr>
+<td>Kikjle</td>
+<td>Kjikjle</td>
+<td>[ˈçɪçlʲə]</td>
+<td>dårlig, synd, negativt</td>
+<td>Det var kjikjle at turen vart avlyst.</td>
+</tr>
+<tr>
+<td>Kurin</td>
+<td>Kurin</td>
+<td>[ˈkʉːɾɪɲ]</td>
+<td>uggen</td>
+<td>Jeg følte meg kurin etter kjøreturen.</td>
+</tr>
+<tr>
+<td>Lemklopp</td>
+<td>Lemklåpp</td>
+<td>[ˈlɛmklɔpː]</td>
+<td>låvebro</td>
+<td>Vi kjørte traktoren opp lemkloppen.</td>
+</tr>
+<tr>
+<td>Likest</td>
+<td>Likast</td>
+<td>[ˈliːkəst]</td>
+<td>best</td>
+<td>Dette alternativet er likest.</td>
+</tr>
+<tr>
+<td>Maroder</td>
+<td>Maroder</td>
+<td>[ˈmɑɾuːdəɾ]</td>
+<td>mørbanket</td>
+<td>Han var maroder etter trening.</td>
+</tr>
+<tr>
+<td>Mjælk</td>
+<td>Mjælk</td>
+<td>[mjɛlk]</td>
+<td>melk</td>
+<td>Kan du hente mjælk fra kjøleskapet?</td>
+</tr>
+<tr>
+<td>Mort</td>
+<td>Mort</td>
+<td>[mɔʈ]</td>
+<td>fiskeart</td>
+<td>Vi så en mort i vannkanten.</td>
+</tr>
+<tr>
+<td>Ofyfat</td>
+<td>Ofyfat</td>
+<td>[ˈuːfyːfɑt]</td>
+<td>matgris</td>
+<td>Han åt opp alt og vart kalt en ofyfat.</td>
+</tr>
+<tr>
+<td>Porre</td>
+<td>Porre</td>
+<td>[ˈpɔrːə]</td>
+<td>pirke</td>
+<td>Ikke porre i såret.</td>
+</tr>
+<tr>
+<td>Porskføre</td>
+<td>Porskfør</td>
+<td>[ˈpuʂkføːɾə]</td>
+<td>dårlig føre</td>
+<td>Det var porskføre på fjellet.</td>
+</tr>
+<tr>
+<td>Pæsse</td>
+<td>Pæsse</td>
+<td>[ˈpɛsːə]</td>
+<td>hviske</td>
+<td>Hun begynte å pæsse til sidemannen.</td>
+</tr>
+<tr>
+<td>Pætte</td>
+<td>Pætte</td>
+<td>[ˈpɛtːə]</td>
+<td>pytte</td>
+<td>Det lå ei lita pætte ved veien.</td>
+</tr>
+<tr>
+<td>Res</td>
+<td>Res</td>
+<td>[ɾeːs]</td>
+<td>kornet gomme</td>
+<td>De serverte res til kaffen.</td>
+</tr>
+<tr>
+<td>Rollku</td>
+<td>Rollku, Rullku</td>
+<td>[ˈɾulʲkʉ]</td>
+<td>vaglete båt</td>
+<td>Rollkuen gynget i bølgene.</td>
+</tr>
+<tr>
+<td>Rottenstokken</td>
+<td>Rottenstokken</td>
+<td>[ˈrɔtːənstɔkːəɲ]</td>
+<td>rotten tømmerstokk</td>
+<td>Der var rottenstokken.</td>
+</tr>
+<tr>
+<td>Segnan</td>
+<td>Segnanj</td>
+<td>[ˈsɛɡnɑɲ]</td>
+<td>urett</td>
+<td>Det var segnan at hun ikke fikk være med.</td>
+</tr>
+<tr>
+<td>Sengner om</td>
+<td>Sengne om</td>
+<td>[ˈsɛŋɲəɾ ɔm]</td>
+<td>besvimer</td>
+<td>Han vart svimmel og sengna om.</td>
+</tr>
+<tr>
+<td>Skjemt</td>
+<td>Skjæmt</td>
+<td>[ʂɛmːt]</td>
+<td>rotten</td>
+<td>Frukten var skjemt og måtte kastes.</td>
+</tr>
+<tr>
+<td>Skolten</td>
+<td>Skålten</td>
+<td>[ˈskuːlʲtəɲ]</td>
+<td>skallen</td>
+<td>Han hadde vondt i skolten.</td>
+</tr>
+<tr>
+<td>Skrymp</td>
+<td>Skrymp</td>
+<td>[ˈskɾʏmp]</td>
+<td>minker, god</td>
+<td>Vannet skrymp etter tørken.</td>
+</tr>
+<tr>
+<td>Snarragadd</td>
+<td>Snarragadd</td>
+<td>[ˈsnɑrːɑɡɑdː]</td>
+<td>snurret tre</td>
+<td>En snarragadd var i veien.</td>
+</tr>
+<tr>
+<td>Snelltråd</td>
+<td>Snelltråd</td>
+<td>[ˈsnɛlʲtɾoːd]</td>
+<td>sytråd</td>
+<td>Hun fant fram snelltråd og nål.</td>
+</tr>
+<tr>
+<td>Snelltråsjetto</td>
+<td>Snelltråsjetto</td>
+<td>[ˈsnɛlʲtɾɔːʂətːu]</td>
+<td>diaré</td>
+<td>Han fikk snelltråsjetto etter tacoen.</td>
+</tr>
+<tr>
+<td>Snerrillpæs</td>
+<td>Snerrillpæs</td>
+<td>[ˈsnɛrːɪlʲpɛːs]</td>
+<td>kjønnsorgan</td>
+<td>Menn har vel snerrillpæsa.</td>
+</tr>
+<tr>
+<td>Snykave</td>
+<td>Snykave</td>
+<td>[ˈsnyːkɑːʋə]</td>
+<td>snøfokk</td>
+<td>Det var snykave langs veien.</td>
+</tr>
+<tr>
+<td>Snyteskaft</td>
+<td>Snytskaft</td>
+<td>[ˈsnyːtəskɑft]</td>
+<td>nese</td>
+<td>Han fikk et slag på snyteskaftet.</td>
+</tr>
+<tr>
+<td>Snøs</td>
+<td>Snøs</td>
+<td>[snøːs]</td>
+<td>tulling</td>
+<td>Ikke vær en snøs.</td>
+</tr>
+<tr>
+<td>Snåe</td>
+<td>Snåe, snoe?</td>
+<td>[ˈsnoːə]</td>
+<td>kaldt</td>
+<td>Det vart snåe da sola gikk ned.</td>
+</tr>
+<tr>
+<td>Snåsse</td>
+<td>Snåsse</td>
+<td>[ˈsnoːsːə]</td>
+<td>mumse</td>
+<td>Hun satt og snåssa på en kjeks.</td>
+</tr>
+<tr>
+<td>Stitjle</td>
+<td>Stitjle</td>
+<td>[ˈstɪtʃlʲə]</td>
+<td>dårlig vær</td>
+<td>Vi vart inne på grunn av stitjle.</td>
+</tr>
+<tr>
+<td>Syndtakor</td>
+<td>Syndtakor</td>
+<td>[ˈsʏnːtɑkuːɾ]</td>
+<td>ødeleggelse</td>
+<td>Stormen førte til syndtakor på naustet.</td>
+</tr>
+<tr>
+<td>Takjlete</td>
+<td>Takjlåt</td>
+<td>[ˈtɑçlʲətə]</td>
+<td>redd, pyse</td>
+<td>Han vart takjlete da det begynte å mørkne.</td>
+</tr>
+<tr>
+<td>Taramedde</td>
+<td>Tarameddje</td>
+<td>[ˈtɑːɾɑmɛdːə]</td>
+<td>rød torsk</td>
+<td>Vi fikk taramedde til middag.</td>
+</tr>
+<tr>
+<td>Trele</td>
+<td>Trele</td>
+<td>[ˈtɾeːlʲə]</td>
+<td>vanskelig</td>
+<td>Det var trele å få opp den gamle døra.</td>
+</tr>
+<tr>
+<td>Trelete</td>
+<td>Trelåt</td>
+<td>[ˈtɾeːlʲåt]</td>
+<td>klumsete</td>
+<td>Han var trelete da han bar eskene.</td>
+</tr>
+<tr>
+<td>Trellgorre</td>
+<td>Trellgorre</td>
+<td>[ˈtɾɛlʲɡɔrːə]</td>
+<td>vanskelig person</td>
+<td>Hun syntes naboen var en trellgorre.</td>
+</tr>
+<tr>
+<td>Tullskafna</td>
+<td>Tullskafna</td>
+<td>[ˈtʉlʲskɑːfɲɑ]</td>
+<td>tull</td>
+<td>Hele historien var bare tullskafna.</td>
+</tr>
+<tr>
+<td>Tuppelure</td>
+<td>Tuppelure</td>
+<td>[ˈtʉpːəlʉːɾə]</td>
+<td>tuppete</td>
+<td>Hun hadde på seg en tuppelure hatt.</td>
+</tr>
+<tr>
+<td>Tverrpåle</td>
+<td>Tverrpåle</td>
+<td>[ˈtʋæɾːpɔːlʲə]</td>
+<td>sta</td>
+<td>Han er en tverrpåle og vil ikke ombestemme seg.</td>
+</tr>
+<tr>
+<td>Tåe</td>
+<td>Tåe</td>
+<td>[ˈtɔːə]</td>
+<td>trått føre</td>
+<td>Det var tåe på veien etter mildværet.</td>
+</tr>
+<tr>
+<td>Tåhenna</td>
+<td>Tåhenna</td>
+<td>[ˈtɔːhɛnːɑ]</td>
+<td>kjærestestjeling</td>
+<td>Han vart tåhenna.</td>
+</tr>
+<tr>
+<td>Ufantsligvole</td>
+<td>Ufantslivole</td>
+<td>[ˈʉfɑntslʲiɡʋuːlʲə]</td>
+<td>negativt</td>
+<td>Han hadde en ufantsligvole kommentar.</td>
+</tr>
+<tr>
+<td>Uforlikt</td>
+<td>Uforlekt</td>
+<td>[ˈʉfuːɾlɪkt]</td>
+<td>uenige</td>
+<td>De var uforlikt om hvor de skulle dra.</td>
+</tr>
+<tr>
+<td>Ugge</td>
+<td>Ugge</td>
+<td>[ˈʉɡːə]</td>
+<td>fiskefinne</td>
+<td>Fisken hadde ugger.</td>
+</tr>
+<tr>
+<td>Unnholt</td>
+<td>Unnhålt</td>
+<td>[ˈʉnːhɔlʲt]</td>
+<td>underglatt</td>
+<td>Veien var unnholt etter frostnetta.</td>
+</tr>
+<tr>
+<td>Utanne</td>
+<td>Utanne, otanne</td>
+<td>[ʉˈtɑnːə]</td>
+<td>trollunge</td>
+<td>Ungene kalte ham en utanne.</td>
+</tr>
+<tr>
+<td>Vindøyd</td>
+<td>Vinnøgd</td>
+<td>[ˈʋɪnːøʏd]</td>
+<td>sjeløyd</td>
+<td>Han så litt vindøyd ut på bildet.</td>
+</tr>
+<tr>
+<td>Vrangpåle</td>
+<td>Vrangpåle</td>
+<td>[ˈʋɾɑŋpoːlʲə]</td>
+<td>vanskelig person</td>
+<td>Det var vrient å bli enig med den vrangpålen.</td>
+</tr>
+<tr>
+<td>Vøl</td>
+<td>Vøl</td>
+<td>[ʋøːlʲ]</td>
+<td>reparere, røre</td>
+<td>Vi må vøl litt på gjerdet før vinteren.</td>
+</tr>
+</tbody></table>
+        </div>
+    </div>
+    <span id="noMatch" style="display:none;">
+            Ingen søkeresultat funnet!
+    </span>
+    <footer>
+
+    </footer>
+<script>
+
+    var input, table, tr, cell;
+    input = document.getElementById('search');
+    table = document.getElementById('words');
+    tr = table.getElementsByTagName('tr');
+    let noMatchMessage = document.getElementById('noMatch');
+
+    input.addEventListener('input', function () {
+        let filter = input
+            .value
+            .toLowerCase();
+        let matchFound = false;
+
+        for (let i = 1; i < tr.length; i++) {
+            let cells = tr[i]
+                .getElementsByTagName('td');
+            let found = false;
+
+            for (let j = 0; j < cells.length; j++) {
+                cell = cells[j];
+                if (cell.textContent.toLowerCase().indexOf(filter) > -1) {
+                    found = true;
+                    matchFound = true;
+                    break;
+                }
+            }
+
+            if (found) {
+                tr[i].style.display = '';
+            } else {
+                tr[i].style.display = 'none';
+            }
+        }
+
+        if (!matchFound) {
+            noMatchMessage.style.display = 'block';
+        } else {
+            noMatchMessage.style.display = 'none';
+        }
+    });
+
+
+    function mobilemenu() {
+    var x = document.getElementById("header");
+    if (x.className === "header") {
+        x.className += " mobile";
+    } else {
+        x.className = "header";
+    }
+    }
+</script>
+</body>
+</html>
