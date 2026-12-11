@@ -216,6 +216,13 @@ h2 {
     margin: 0 auto;
 
 }
+.tbox2 {
+
+    width: 40%;
+    align-self: center;
+    margin: 0 auto;
+
+}
 
 b {
 
@@ -299,13 +306,6 @@ img {
     font-size: 20pt;
     position: relative;
   }
-  .tbox {
-
-    width: 70%;
-    align-self: center;
-    margin: 0 auto;
-
-  }
   .search, .search:active {
     width: 100%;
     font-size: 10pt;
@@ -314,7 +314,7 @@ img {
   .sbutton {
 
     font-size: 5vw !important;
-    font-size: large;
+    font-size: 5vw;
     border-radius: 40px;
     padding: 15px 40px;
     margin: 40px 40px;
@@ -323,16 +323,68 @@ img {
 }
 
   h2 {
-  font-weight: normal;
-  font-size: 7vw;
+    margin: 4vh 0 00px;
+    padding: 2.5vh 5vw;
+    font-weight: bold;
+    font-size: 10vw;
   }
+
+  .tbox {
+    width: 70%;
+    align-self: center;
+    line-height: 70%;
+    font-size: 9vw;
+    text-shadow: 0 10px 24px #6b6b6b80;
+
+}
+
+  .tbox b {
+
+    font-size: 5vw;
+    text-shadow: 0 10px 24px #6b6b6b80;
+
+}
+
+  .tbox2 {
+    background: #d3e3fd;
+    box-shadow: ;
+    border-radius: 10px;
+    width: 70%;
+    margin: 30px auto 0;
+    padding: 20px 10px 30px;
+    align-self: center;
+    line-height: 70%;
+    font-size: 9vw;
+    text-shadow: 0 10px 24px #6b6b6b80;
+    box-shadow: 0 10px 30px #4747473f;
+
+}
+  .tbox2 b {
+
+    font-size: 5vw;
+    font-family: Montserrat;
+    color: #540da5c9;
+    text-shadow: 0 10px 24px #6b6b6b80;
+
+}
+
 
   #header a:not(:first-child), .dropmenu .dropbtn {
     display: none;
   }
   .logo{
       display: block !important;
+      font-weight: bold;
   }
+  .limg {
+        margin: -20px 5px 20px -20px;
+  }
+  #header {
+    height: 86px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 46, 0.521)
+
+}
+
   #header a.menu {
       float: right;
       display: block;
@@ -354,19 +406,24 @@ img {
     position: relative;
     top: 0px;
     right: 0px;
-    margin-top: 80px;
-  }
+    margin-top: 60px;
+  } 
    #header.mobile .dropmenu-content a {
     padding: 30px 16px !important;
   }
   #header.mobile .dropmenu .dropbtn,
   #header.mobile .logo {
       display: block;
-      width: 100% !important;
+      width: 96% !important;
       text-align: left;
       margin: auto;
       border: none;
   }
+   #header.mobile {
+    height: auto;
+    box-shadow: 0px 0px 10px rgb(0, 0, 46)
+
+}
 }
 
 
