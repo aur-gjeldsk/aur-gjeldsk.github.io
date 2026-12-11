@@ -300,9 +300,10 @@ img {
     font-size: 20pt;
     position: relative;
   }
-  .search, .search:active {
-    width: 100%;
+  #search, #search:active {
+    width: 87% !important;
     font-size: 10pt;
+    padding: 16px 4vw!important;
   }
 
   .sbutton {
