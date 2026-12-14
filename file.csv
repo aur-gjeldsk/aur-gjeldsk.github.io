@@ -27,14 +27,14 @@ Gnellstikk;Gnellstekk;[ˈɡnɛlʲstɪkː];bråkete person;Nå er du en gnellstek
 Gorrhyse;Gorrhys;[ˈɡɔrːhyːsə];dårlig hyse;Fisken var en gorrhyse.
 Gutvott;Gutvott;[ˈɡʉtʋɔtː];ung gutt;Broren hans var en gutvott.
 Helåt;Helåt;[ˈheːlʲɔt];fortjent straff;Det kunne helåt'n.
-Hålt;Hålt;[hɔʲt];glatt;Det var hålt på trappa.
 Hustre;Hustre;[ˈhʉstɾə];kaldt;Det var hustre ute i morges.
+Hålt;Hålt;[hɔʲt];glatt;Det var hålt på trappa.
 Hånstaur;Hånstæur;[ˈhoːnstæʉɾ];krangelfant;Han vart kalt en hånstaur etter krangelen.
 Håsso;Håsso, Håssolæsta;[ˈhɔsːu];sokker;Jeg fant ikke hossoene mine.
 Ildt, ilt;Ijlt, ilt;[ɪlʲt];vondt;Det gjør ilt i foten.
 Jol;Jol;[juːlʲ];moden;Bærene er jol nå.
 Karravolen;Karravolinj;[ˈkɑrːɑʋuːlʲɪɲ];overlegen;Han var karravolen og turte å prøve.
-Skikjle;sjikjle;[ˈçɪçlʲə];ekkelt, negativt;Det var skikjle at turen vart avlyst.
+Kaven;Kavinj;[’kɑʋɪɲ];Urolig, stressa;Det gjorde meg kaven!
 Kjelen;Kjelinj;[ˈçelʲɪɲ];kuldeutolerant;Han var kjelen på å komme seg ut.
 Kuren;Kurin;[ˈkʉːɾɪɲ];uggen, syk;Jeg følte meg kuren etter kjøreturen.
 Lemklopp;Lemklåpp;[ˈlɛmklɔpː];låvebro;Vi kjørte traktoren opp lemkloppen.
@@ -47,17 +47,17 @@ Mjælk;Mjælk;[mjɛlk];melk;Kan du hente mjælk fra kjøleskapet?
 Mort;Môrt;[mɔʈ];fiskeart;Vi så en mort i vannkanten.
 Nypotet;Nypotet;[’nypotet];sokkehull;Har du fått nypotet?
 Nåless;Nålless;[ˈnɔːləːs];noenledes;Du må ikke fare nåless.
-Ufyfat;Ofyfat, æfyfat;[ˈuːfyːfɑt];matgris;Han åt opp alt og vart kalt en ofyfat.
 Porre;Porre;[ˈpɔrːə];pirke;Ikke porre i såret.
 Porskføre;Porskfør;[ˈpuʂkføːɾə];dårlig føre;Det var porskføre på fjellet.
 Pæsse;Pæsse;[ˈpɛsːə];hviske;Hun begynte å pæsse til sidemannen.
 Pætte;Pætte;[ˈpɛtːə];pytte;Det lå ei lita pætte ved veien.
 Res;Res;[ɾeːs];kornet gomme;De serverte res til kaffen.
-Rullku;Rôllku, rullku;[ˈɾulʲkʉ];vaglete båt;Rollkua gynget i bølgene.
 Rottenstokken;Rottenstokken;[ˈrɔtːənstɔkːəɲ];rotten tømmerstokk;Der var rottenstokken.
+Rullku;Rôllku, rullku;[ˈɾulʲkʉ];vaglete båt;Rollkua gynget i bølgene.
 Rødtarramedde;Ræutarramedde;[ˈræʉtɑrɑˌmɛdːə];Rød torsk;Det var en god rødtarramedde.
 Segnan;Segnanj;[ˈsɛɡnɑɲ];urett;Det var segnan at hun ikke fikk være med.
 Sengner om;Sengne om;[ˈsɛŋnəɾ ɔm];besvimer;Han vart svimmel og sengnet om.
+Skikjle;sjikjle;[ˈçɪçlʲə];ekkelt, negativt;Det var skikjle at turen vart avlyst.
 Skjemt;Skjæmt;[ʂɛmːt];rotten;Frukten var skjemt og måtte kastes.
 Skolten;Skålten;[ˈskuːlʲtəɲ];skallen;Han hadde vondt i skolten.
 Skrymp;Skrymp;[ˈskɾʏmp];minker, god;Vannet skrympet etter tørken.
@@ -85,6 +85,7 @@ Tåe;Tåe;[ˈtɔːə];trått føre;Det var tåe på veien etter mildværet.
 Tåhenna;Tåhænna;[ˈtɔːhænːɑ];kjærestestjeling;Han vart tåhenna.
 Ufantsligvole;Ufantslivolje;[ˈʉfɑntslʲiʋuːlʲə];negativt;Han hadde en ufantsligvole kommentar.
 Uforlikt;Uforlekt;[ˈʉfuːɾləkt];uenige;De var uforlikt om hvor de skulle dra.
+Ufyfat;Ofyfat, æfyfat;[ˈuːfyːfɑt];matgris;Han åt opp alt og vart kalt en ofyfat.
 Ugge;Ugge;[ˈʉɡːə];fiskesider;Vi måtte fjerne uggene på fisken.
 Unnhålt;Unnhålt, unnhårt;[ˈʉɲːhɔlʲt];underglatt;Det var unnhålt under snøen.
 Utanne;Utanne, otanne;[ʉˈtɑnːə];trollunge;Ungene kalte ham en utanne.
@@ -92,4 +93,3 @@ Vindfull;Vinnfullj;[vinfʉl];Fisetrengt;I dag er jeg vindfull.
 Vindøyd;Vinnøgd;[ˈʋɪnːægd];sjeløyd;Han så litt vindøyd ut på bildet.
 Vrangpåle;Vrangpåle;[ˈʋɾɑŋpoːlʲə];vanskelig person;Det var vrient å bli enig med den vrangpålen.
 Vøl;Vøl;[ʋøːlʲ];våge;Du vøler ikke å være borti!
-Kaven;Kavinj;[’kɪɲ;Urolig, stressa;
