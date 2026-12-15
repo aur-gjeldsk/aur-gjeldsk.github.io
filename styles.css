@@ -1,9 +1,9 @@
-  @font-face {
+@font-face {
 
-    font-family: Montserrat;
-    src: url(assets/Montserrat.ttf);
+font-family: Montserrat;
+src: url(assets/Montserrat.ttf);
 
-  }
+}
 
 footer {
 
@@ -37,6 +37,7 @@ footer {
     display: block;
     padding: 30px 16px;
     margin: 0;
+    overflow-x: unset;
     text-align: center;
     text-decoration: none;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -153,11 +154,6 @@ footer {
 
 }
 
-@media screen and (max-width: 600px) {
-
-}
-
-
 body {
 
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -201,7 +197,7 @@ body {
 
 h2 {
 
-    margin: 10vh 0 10px;
+    margin: 11vh 0 18px;
     color: #fff;
     font-family: Montserrat;
     font-weight: normal;
@@ -228,8 +224,9 @@ b {
 
     color: #fff;
     font-weight: normal;
-    font-size: 20px;
+    font-size: 1.2vw;
     text-wrap-style: balance;
+    line-height: 4vh;
 
 }
 
@@ -237,14 +234,14 @@ b {
 .sbutton {
 
     background: #d3e3fd;
-    font-size: 30pt !important;
+    font-size: 2vw !important;
     color: #540da5c9;
     border: 4px solid #a56dff;
     box-shadow: 0 10px 30px #4747473f;
     font-size: large;
-    border-radius: 40px;
-    padding: 15px 40px;
-    margin: 40px 40px;
+    border-radius: 4vw;
+    padding: 1.5vh 4vw;
+    margin: 4vh 4vh;
     cursor: pointer;
 
 }
@@ -306,11 +303,12 @@ img {
     padding: 16px 4vw!important;
   }
 
-  .sbutton {
+  .sbutton, .sbutton:active, .sbutton:hover {
 
     font-size: 5vw !important;
     font-size: 5vw;
     border-radius: 40px;
+    border-width: 3px;
     padding: 15px 40px;
     margin: 40px 40px;
     cursor: pointer;
@@ -322,6 +320,12 @@ img {
     padding: 2.5vh 5vw;
     font-weight: bold;
     font-size: 10vw;
+  }
+  .sh2 {
+    margin: 4vh 0 00px;
+    padding: 2.5vh 5vw;
+    font-weight: bold;
+    font-size: 8.4vw;
   }
 
   .tbox {
@@ -382,6 +386,7 @@ img {
   #header a.menu {
       float: right;
       display: block;
+      font-size:20px
   }
 
   #header.mobile {position: relative;}
@@ -405,12 +410,19 @@ img {
    #header.mobile .dropmenu-content a {
     padding: 30px 16px !important;
   }
-  #header.mobile .dropmenu .dropbtn,
+  #header.mobile .dropmenu,
   #header.mobile .logo {
       display: block;
       width: 96% !important;
       text-align: left;
       margin: auto;
+      border: none;
+  }
+    #header.mobile .dropbtn {
+      display: block;
+      width: 96% !important;
+      text-align: left;
+      margin: auto 6vw 18px;
       border: none;
   }
    #header.mobile {
