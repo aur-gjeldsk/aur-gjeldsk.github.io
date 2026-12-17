@@ -35,6 +35,9 @@
             <h2 class="sh2">Søk etter et ord...</h2>
             <input id="search" onkeyup="myFunction()" placeholder="Søk her...">
             <div class="bg">
+                <span id="noMatch" style="display:none;">
+                    Ingen søkeresultat funnet!
+                </span>
                 <table id="words">
 <thead><tr><th title="Field #1">Formell stavelse</th>
 <th title="Field #2">Uformell stavelse</th>
@@ -701,16 +704,15 @@
 <td>Du vøler ikke å være borti!</td>
 </tr>
 </tbody></table>
-<span id="noMatch" style="display:none;">
-            Ingen søkeresultat funnet!
+
             </div>
         </div>
-    </div>
+    </div> 
     
-    </span>
     <footer>
-    <footer>
-        OBS! Denne nettsiden er en WP (work in progress) og ikke komplett enda. Ikke forvent at at alt fungerer helt enda.
+        <b>
+            OBS! Denne nettsiden er en WP (work in progress) og ikke komplett enda. Ikke forvent at at alt fungerer helt enda.
+        </b>
     </footer>
 <script>
 
